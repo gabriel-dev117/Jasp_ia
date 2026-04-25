@@ -1,0 +1,3 @@
+Optamos por usar o pyttsx3 (que é mais leve e rápido, mas robótico) ao
+invés de usar o NeuralTTS (que é mais pesado e lento, mas realista); levando em consideração
+que o foco no momento é performance e não estética.
